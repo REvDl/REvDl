@@ -1,7 +1,7 @@
 <table border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td colspan="3" style="padding-bottom: 6px;">
-      <img src="https://komarev.com/ghpvc/?username=REvDl&color=3768B2&style=flat&label=Profile+views" alt="Profile views" />
+      <img src="https://komarev.com/ghpvc/?username=REvDl&color=3768B2&style=flat&label=Profile+views&page=PRINCIPAL" alt="Profile views" />
     </td>
   </tr>
   <tr>
