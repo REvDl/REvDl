@@ -1,9 +1,9 @@
 <table border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td colspan="3" style="padding-bottom: 6px;">
-      <img src="https://komarev.com/ghpvc/?username=REvDl&color=3768B2&style=flat&label=Profile+views&page=PRINCIPAL" alt="Profile views" />
-    </td>
-  </tr>
+<tr>
+  <td colspan="3" style="padding-bottom: 6px;">
+    <img src="https://komarev.com/ghpvc/?username=REvDl&color=3768B2&style=flat&label=Profile+views&page=PRINCIPAL" alt="Profile views" />&nbsp;<a href="https://pypi.org/user/REvDi/"><img src="https://img.shields.io/badge/PyPI-REvDi-3768B2?style=flat&logo=pypi&logoColor=white" alt="PyPI" /></a>
+  </td>
+</tr>
   <tr>
     <td>
       <img src="https://github-readme-stats.shion.dev/api?username=REvDl&show_icons=true&theme=holi&rank_icon=github" height="195" alt="My Stats" />
