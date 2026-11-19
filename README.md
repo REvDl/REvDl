@@ -1,9 +1,9 @@
 <table border="0" cellpadding="0" cellspacing="0">
-<tr>
-  <td colspan="3" style="padding-bottom: 6px;">
-    <img src="https://komarev.com/ghpvc/?username=REvDl&color=3768B2&style=flat&label=Profile+views&page=PRINCIPAL" alt="Profile views" />&nbsp;<a href="https://pypi.org/user/REvDi/"><img src="https://img.shields.io/badge/PyPI-REvDi-3768B2?style=flat&logo=pypi&logoColor=white" alt="PyPI" /></a>
-  </td>
-</tr>
+  <tr>
+    <td colspan="3">
+      <img src="./assets/profile.svg" width="100%" alt="REvDi: Python / Backend Developer. Focus: async systems, databases, automation. Stack: FastAPI, SQLAlchemy, PostgreSQL, Redis, Docker." />
+    </td>
+  </tr>
   <tr>
     <td>
       <img src="https://github-readme-stats.shion.dev/api?username=REvDl&show_icons=true&theme=holi&rank_icon=github" height="195" alt="My Stats" />
@@ -16,13 +16,22 @@
     </td>
   </tr>
   <tr>
-    <td colspan="3" style="padding-top: 10px;">
+    <td colspan="3">
       <img src="https://github-readme-activity-graph-sigma-beryl.vercel.app/graph?username=REvDl&theme=react-dark&hide_border=true&bg_color=040415&color=DBEEFF&line=3768B2&point=50A7FF" alt="Activity graph" />
     </td>
   </tr>
   <tr>
-    <td colspan="3" style="padding-top: 10px;">
-      <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/FastAPI-Framework-009688?style=flat-square&logo=fastapi&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/Redis-Caching-DC382D?style=flat-square&logo=redis&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/SQLAlchemy-ORM-D71F26?style=flat-square&logo=sqlalchemy&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/Docker-Container-2496ED?style=flat-square&logo=docker&logoColor=white" />
+    <td colspan="3" align="center">
+      <img src="https://komarev.com/ghpvc/?username=REvDl&color=3768B2&style=flat&label=Profile+views&page=PRINCIPAL" alt="Profile views" />&nbsp;<a href="https://pypi.org/user/REvDi/"><img src="https://img.shields.io/badge/PyPI-REvDi-3768B2?style=flat&logo=pypi&logoColor=white" alt="PyPI" /></a>
     </td>
   </tr>
 </table>
+
+<details>
+<summary>About / text version</summary>
+
+Python / Backend Developer, passionate about asynchronous systems, databases, and automation.
+
+**Stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, Redis, Docker.
+
+</details>
