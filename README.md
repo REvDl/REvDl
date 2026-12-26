@@ -21,6 +21,11 @@
     </td>
   </tr>
   <tr>
+    <td colspan="3">
+      <img src="https://raw.githubusercontent.com/REvDl/REvDl/output/githon.gif" width="100%" alt="githon: pixel python growing with my GitHub activity" />
+    </td>
+  </tr>
+  <tr>
     <td colspan="3" align="center">
       <img src="https://komarev.com/ghpvc/?username=REvDl&color=3768B2&style=flat&label=Profile+views&page=PRINCIPAL" alt="Profile views" />&nbsp;<a href="https://pypi.org/user/REvDi/"><img src="https://img.shields.io/badge/PyPI-REvDi-3768B2?style=flat&logo=pypi&logoColor=white" alt="PyPI" /></a>
     </td>
